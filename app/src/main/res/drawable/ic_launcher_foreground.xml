@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- L-shaped rover. Artwork stays inside the central 66dp safe circle. -->
+    <path android:fillColor="#F3EFE3" android:pathData="M34,34 H45 V53 H75 L67,64 H34 Z" />
+    <path android:fillColor="#F2794B" android:pathData="M47,72 A5,5 0,1 0,37,72 A5,5 0,1 0,47,72 Z M69,72 A5,5 0,1 0,59,72 A5,5 0,1 0,69,72 Z" />
+</vector>
